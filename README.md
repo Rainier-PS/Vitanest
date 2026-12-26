@@ -18,4 +18,4 @@ This project is created for the Codeavour 7.0 International coding competition.
 
 1. Aflah Berlian Darmanta
 2. I Gede Made Kenan Putra Dharma
-3. Rainier Pearson Saputra
+3. [Rainier Pearson Saputra](https://rainier-ps.pages.dev/)
